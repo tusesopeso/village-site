@@ -75,6 +75,9 @@ nav.links a.lang { color: var(--gold); border: 1px solid var(--gold); border-rad
 }
 .btn:active { border-bottom-width: 2px; transform: translateY(4px); box-shadow: none; }
 .btn.soon { background: #3a3446; border-color: #22202a; color: var(--sub); cursor: default; }
+/* App Store のバッジ（Apple の Marketing Tools の公式の絵をそのまま読みこむ。形や色は変えない） */
+.store-badge { display: inline-block; line-height: 0; }
+.store-badge img { height: 54px; width: auto; display: block; }
 .note { font-size: 13px; color: var(--sub); margin-top: 12px; }
 .phones { display: flex; gap: 16px; justify-content: center; align-items: flex-end; }
 .phone {
