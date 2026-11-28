@@ -173,3 +173,25 @@ footer a { color: var(--sub); }
 .hero .wrap > *, .feature > *, .shots figure, .phones > .phone { min-width: 0; }
 .phone img { max-width: 100%; }
 body { overflow-x: hidden; }
+
+/* 報道向けのページ（press/。2026-11-29） */
+.press-hero { padding: 48px 0 24px; }
+.press-hero h1 { margin: 0 0 12px; font-size: clamp(30px, 6vw, 48px); line-height: 1.2; color: var(--gold); }
+.press-hero h1 small { display: block; font-size: 0.45em; color: var(--text); margin-top: 6px; letter-spacing: 0.04em; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.facts table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-size: 14px; }
+.facts th, .facts td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.facts th { color: var(--gold-light); white-space: nowrap; width: 8.5em; font-weight: 700; }
+.facts tr:last-child th, .facts tr:last-child td { border-bottom: none; }
+.press-files { display: flex; flex-wrap: wrap; gap: 10px; }
+.press-files a { background: var(--card); border: 1px solid var(--gold); border-radius: 999px; padding: 6px 18px; text-decoration: none; font-weight: 700; }
+.press-h { margin-top: 40px; }
+.press-video { width: 100%; max-width: 720px; border-radius: 12px; border: 1px solid var(--line); background: #000; display: block; }
+.press-icon img { width: 160px; height: 160px; border-radius: 32px; display: block; }
+.press-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
+.press-grid a { display: block; min-width: 0; }
+.press-grid img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--line); }
+@media (max-width: 760px) {
+  .facts { grid-template-columns: 1fr; }
+  .press-grid { grid-template-columns: repeat(3, 1fr); }
+}
